@@ -2,7 +2,7 @@
  * [INPUT]: 依赖 ./api 的所有函数，依赖 ./types 的 Order，依赖 ./components/OrderFormModal
  * [OUTPUT]: 对外提供 App 根组件
  * [POS]: 应用入口，管理全部订单状态与交互逻辑
- * [PROTOCOL]: 变更时更新此头部，然后检查 CLAUDE.md
+ * [PROTOCOL]: 变更时更新此头部
  */
 
 import { useEffect, useState } from 'react';

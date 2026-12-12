@@ -2,7 +2,7 @@
  * [INPUT]: 依赖 ../api 的 createOrder/updateOrder，依赖 ../types 的 Order
  * [OUTPUT]: 对外提供 OrderFormModal 组件（新建/编辑双模式）
  * [POS]: 订单表单弹窗，order prop 存在则为编辑模式，否则为新建模式
- * [PROTOCOL]: 变更时更新此头部，然后检查 CLAUDE.md
+ * [PROTOCOL]: 变更时更新此头部
  */
 
 import { useState } from 'react';

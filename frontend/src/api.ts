@@ -1,8 +1,7 @@
 /**
  * [INPUT]: 依赖 ./types 的 Order、CreateOrderPayload
- * [OUTPUT]: 对外提供 fetchOrders、createOrder 函数
+ * [OUTPUT]: 对外提供 fetchOrders、createOrder、updateOrder、updateOrderStatus、deleteOrder 函数
  * [POS]: API 层，封装所有后端通信，组件不直接 fetch
- * [PROTOCOL]: 变更时更新此头部，然后检查 CLAUDE.md
  */
 
 import type { Order, CreateOrderPayload } from './types';

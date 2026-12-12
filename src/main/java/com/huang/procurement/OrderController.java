@@ -1,7 +1,7 @@
 // [INPUT]:  依赖 Order 实体，依赖 Spring Web（@RestController / ResponseEntity）
 // [OUTPUT]: 对外暴露 /orders REST 端点（GET / POST / PUT / PATCH / DELETE）
 // [POS]:    procurement 模块唯一 HTTP 入口，内存 ArrayList 作为临时数据源
-// [PROTOCOL]: 变更时更新此头部，然后检查 CLAUDE.md
+
 package com.huang.procurement;
 
 import org.springframework.http.ResponseEntity;
@@ -60,4 +60,5 @@ public class OrderController {
             ? ResponseEntity.noContent().build()
             : ResponseEntity.notFound().build();
     }
+
 }
